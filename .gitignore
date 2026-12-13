@@ -145,3 +145,16 @@ mlruns/
 outputs/
 random_forest_dir/
 multirun/
+
+# Local installation files
+miniconda.sh
+miniconda3/
+
+# Generated experiment files
+wandb/
+mlruns/
+artifacts/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
