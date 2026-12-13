@@ -158,3 +158,4 @@ artifacts/
 # Python cache
 __pycache__/
 .ipynb_checkpoints/
+rf_config.json
