@@ -87,3 +87,15 @@ def test_similar_neigh_distrib(data: pd.DataFrame, ref_data: pd.DataFrame, kl_th
 ########################################################
 # Implement here test_row_count and test_price_range   #
 ########################################################
+
+def test_row_count(data: pd.DataFrame, ref_data: pd.DataFrame) -> None:
+    """Test that the dataset size is within 20% of the reference dataset."""
+
+    assert len(data) > 0
+
+    assert len(ref_data) * 0.8 <= len(data) <= len(ref_data) * 1.2
+
+def test_price_range(data: pd.DataFrame, min_price: float, max_price: float) -> None:
+    """Test that all rental prices are within the accepted price range."""
+
+    assert data["price"].between(min_price, max_price).all()
